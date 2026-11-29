@@ -249,5 +249,7 @@ Staff: clinical visit updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
